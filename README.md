@@ -9,7 +9,7 @@ PIC マイコンを使用して、マクドナルドのマックフライポテ�
 MPLAB X IDE + XC8 (フリー版) です。
 
 ## ターゲット デバイス
-PIC16F1822 用です。
+PIC12F1822 用です。
 
 ## 著作権
 Copyright © 2026, Kentaro HARA. All rights reserved.
